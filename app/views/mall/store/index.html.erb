@@ -1,0 +1,16 @@
+
+<h1>商城 · 商品列表</h1>
+<p><a href="/mall/cart">查看购物车</a> | <a href="/mall/admin">管理后台</a></p>
+<table class="mall-table">
+  <thead><tr><th>名称</th><th>价格</th><th>库存</th><th></th></tr></thead>
+  <tbody>
+    <% @products.each do |p| %>
+      <tr>
+        <td><%= p.name %></td>
+        <td>¥ <%= p.price_display %></td>
+        <td><%= p.stock %></td>
+        <td><a class="btn" href="/mall/product/<%= p.id %>">查看</a></td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>

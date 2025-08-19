@@ -1,0 +1,20 @@
+
+plugins:
+  mall_enabled:
+    default: true
+    client: true
+  mall_wechat_mock:
+    default: true
+    client: true
+  mall_embed_in_list:
+    default: true
+    client: true
+  mall_wechat_app_id:
+    default: ""
+    client: false
+  mall_wechat_mch_id:
+    default: ""
+    client: false
+  mall_wechat_api_key:
+    default: ""
+    client: false

@@ -1,0 +1,7 @@
+
+.mall-table { width: 100%; border-collapse: collapse; }
+.mall-table th, .mall-table td { padding: 8px; border-bottom: 1px solid var(--primary-low); }
+.btn { padding: 6px 10px; border: 1px solid var(--primary-low-mid); border-radius: 6px; }
+.btn-primary { background: var(--tertiary); color: #fff; border-color: var(--tertiary); }
+.grid label { display: block; margin: 6px 0; }
+.mall-logs { font-size: 0.9em; color: var(--primary-medium); }

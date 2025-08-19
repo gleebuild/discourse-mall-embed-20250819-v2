@@ -1,0 +1,19 @@
+
+<h1>优惠券管理</h1>
+<p><a class="btn" href="/mall/admin/coupons/new">新增优惠券</a></p>
+<table class="mall-table">
+  <thead><tr><th>ID</th><th>码</th><th>类型</th><th>金额(分)/百分比</th><th>过期</th><th>限制/已用</th></tr></thead>
+  <tbody>
+    <% @coupons.each do |c| %>
+      <tr>
+        <td><%= c.id %></td>
+        <td><%= c.code %></td>
+        <td><%= c.kind %></td>
+        <td><%= c.kind=='percent' ? c.percent : c.amount_cents %></td>
+        <td><%= c.expires_at %></td>
+        <td><%= c.usage_limit %> / <%= c.used_count %></td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
+<p><a href="/mall/admin">返回</a></p>

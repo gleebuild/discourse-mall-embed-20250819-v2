@@ -1,0 +1,18 @@
+
+<h1>商品管理</h1>
+<p><a class="btn" href="/mall/admin/products/new">新增商品</a></p>
+<table class="mall-table">
+  <thead><tr><th>ID</th><th>名称</th><th>价格(分)</th><th>库存</th><th></th></tr></thead>
+  <tbody>
+    <% @products.each do |p| %>
+      <tr>
+        <td><%= p.id %></td>
+        <td><%= p.name %></td>
+        <td><%= p.price_cents %></td>
+        <td><%= p.stock %></td>
+        <td><a href="/mall/admin/products/<%= p.id %>/edit">编辑</a></td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
+<p><a href="/mall/admin">返回</a></p>

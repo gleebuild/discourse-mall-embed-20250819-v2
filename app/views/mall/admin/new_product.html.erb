@@ -1,0 +1,12 @@
+
+<h1>新增商品</h1>
+<form action="/mall/admin/products" method="post">
+  <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+  <p>名称：<input name="product[name]" required></p>
+  <p>描述：<textarea name="product[description]" rows="4" cols="60"></textarea></p>
+  <p>价格(分)：<input type="number" name="product[price_cents]" value="1000"></p>
+  <p>币种：<input name="product[currency]" value="CNY"></p>
+  <p>库存：<input type="number" name="product[stock]" value="100"></p>
+  <button type="submit" class="btn btn-primary">保存</button>
+</form>
+<p><a href="/mall/admin/products">返回</a></p>
